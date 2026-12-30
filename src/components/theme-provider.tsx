@@ -4,6 +4,17 @@ import { ThemeProvider as NextThemesProvider } from "next-themes"
 import type { ThemeProviderProps } from "next-themes"
 
 export function ThemeProvider({ children, ...props }: ThemeProviderProps) {
-  return <NextThemesProvider {...props}>{children}</NextThemesProvider>
+  const scriptProps = {
+    ...props.scriptProps,
+    type:
+      props.scriptProps?.type ??
+      (typeof window === "undefined" ? undefined : "text/plain"),
+  }
+
+  return (
+    <NextThemesProvider {...props} scriptProps={scriptProps}>
+      {children}
+    </NextThemesProvider>
+  )
 }
 

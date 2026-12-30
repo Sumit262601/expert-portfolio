@@ -1,10 +1,11 @@
 import { defineCollection, defineConfig } from "@content-collections/core";
+import { z } from "zod";
 
 const blog = defineCollection({
   name: "Blog",
   directory: "src/content/blog",
   include: "**/*.md",
-  schema: (z) => ({
+  schema: z.object({
     title: z.string(),
     description: z.string(),
     image: z.string(),

@@ -14,7 +14,7 @@ const Navbar = () => {
 
   return (
     <nav className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container flex h-14 items-center">
+      <div className="container flex space-between h-14 items-center">
         <MobileNavigation />
 
         <div className="hidden md:flex gap-2">

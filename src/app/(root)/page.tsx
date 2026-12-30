@@ -20,6 +20,8 @@ import Image from "next/image";
 import { Ripple } from "@/components/magicui/ripple";
 import { Logo } from "@/assets/index";
 import { ExperiencesTimeline } from "./_components/experiences";
+import { GitHubRepositories } from "@/components/github-repositories";
+
 // import { EducationStack } from "./_components/education";
 
 export default function Page() {
@@ -179,6 +181,11 @@ export default function Page() {
       {/* Experiences */}
       <section id="experiences" className="container">
         <ExperiencesTimeline />
+      </section>
+
+      {/* GitHub Repositories */}
+      <section id="github-repositories" className="container py-12 md:py-24">
+        <GitHubRepositories githubUrl="https://github.com/Sumit262601" />
       </section>
 
       {/* Latset Projects */}

@@ -30,11 +30,13 @@ Sumit is a personal portfolio website showcasing projects, a blog, and other tec
    ```sh
    pnpm install
    ```
-3. **Run the Development Server**  
+3. **GitHub Profile Data**
+   Public repository details are fetched from GitHub without requiring a token.
+4. **Run the Development Server**
    ```sh
    pnpm run dev
    ```
-4. **Open in Browser**  
+5. **Open in Browser**
    Go to `http://localhost:3000`
 
 ---
